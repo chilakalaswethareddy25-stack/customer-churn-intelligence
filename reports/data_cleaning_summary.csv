@@ -1,0 +1,8 @@
+Metric,Before Cleaning,After Cleaning
+Total Rows,7043,7043
+Total Columns,21,21
+Missing Values,0,0
+Hidden Blank TotalCharges,11,0
+Duplicate Rows,0,0
+Duplicate Customer IDs,0,0
+TotalCharges Data Type,str,float64

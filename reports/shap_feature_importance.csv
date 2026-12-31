@@ -1,0 +1,57 @@
+Feature,Mean_Absolute_SHAP
+num__tenure,1.849357216693129
+num__MonthlyCharges,1.8084908991943485
+num__Total_Services,0.6722411332641106
+cat__InternetService_Fiber optic,0.6483477636722621
+cat__InternetService_DSL,0.535256997046042
+num__Is_New_Customer,0.51143925947189
+num__Is_Long_Term_Contract,0.4410573831799455
+cat__Tenure_Group_61-72 Months,0.4104225585581988
+cat__Tenure_Group_13-24 Months,0.3764361477886082
+cat__Tenure_Group_25-36 Months,0.23062316035667998
+cat__Contract_Two year,0.18714041193775438
+cat__PaperlessBilling_No,0.1691754674854865
+cat__Tenure_Group_49-60 Months,0.1596955350169034
+cat__StreamingMovies_Yes,0.1579052973760417
+cat__Tenure_Group_0-12 Months,0.1570045376980289
+cat__StreamingTV_Yes,0.1549896609308463
+cat__StreamingTV_No internet service,0.14455928401737414
+cat__DeviceProtection_No internet service,0.14455928401737414
+cat__OnlineBackup_No internet service,0.14455928401737414
+cat__OnlineSecurity_No internet service,0.14455928401737414
+cat__InternetService_No,0.14455928401737414
+cat__TechSupport_No internet service,0.14455928401737414
+cat__StreamingMovies_No internet service,0.14455928401737414
+cat__OnlineSecurity_No,0.1340730618543089
+num__Avg_Charges_Per_Tenure,0.13217552166175192
+cat__Dependents_Yes,0.12564626115831862
+cat__TechSupport_No,0.12024966991276251
+cat__StreamingMovies_No,0.10718203565393912
+cat__StreamingTV_No,0.10565379812059988
+cat__Partner_No,0.10540370343334868
+cat__gender_Female,0.1005158985385232
+cat__MultipleLines_No,0.09108874703983479
+num__Is_Auto_Payment,0.08966089177946876
+num__TotalCharges,0.08829442487616938
+cat__gender_Male,0.08558226175909246
+cat__PaymentMethod_Mailed check,0.08334693761588051
+cat__OnlineBackup_No,0.08136957818394885
+cat__Partner_Yes,0.08007782942789045
+cat__OnlineSecurity_Yes,0.06747694148650432
+cat__MultipleLines_No phone service,0.06743470619375216
+cat__PhoneService_No,0.06743470619375216
+cat__Contract_One year,0.06392916983402612
+num__SeniorCitizen,0.060794561122696086
+cat__MultipleLines_Yes,0.06042268644464547
+cat__TechSupport_Yes,0.05641521701055307
+cat__DeviceProtection_No,0.03614477276766664
+cat__PaymentMethod_Electronic check,0.03526084632288843
+cat__Dependents_No,0.033887589180308604
+cat__PaymentMethod_Credit card (automatic),0.03343429286566708
+cat__PaymentMethod_Bank transfer (automatic),0.032145550378005955
+cat__Tenure_Group_37-48 Months,0.029685025381874494
+cat__OnlineBackup_Yes,0.026869323651431375
+cat__DeviceProtection_Yes,0.013523196610302811
+cat__PhoneService_Yes,0.01309683699666916
+cat__Contract_Month-to-month,0.008804824997524163
+cat__PaperlessBilling_Yes,0.003179361613652444
