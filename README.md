@@ -24,3 +24,20 @@ Threshold optimization prioritizes churn detection at the expense of precision a
 ## Live Application
 
 [Launch Customer Churn Intelligence Dashboard](https://customer-churn-intelligence-swetha.streamlit.app/)
+
+## Dashboard Screenshots
+
+### Executive Dashboard
+![Executive Dashboard](dashboard/executive_dashboard.png)
+
+### Customer Analytics
+![Customer Analytics](dashboard/customer_analytics.png)
+
+### Individual Churn Prediction
+![Churn Prediction](dashboard/churn_prediction.png)
+
+### Batch Prediction
+![Batch Prediction](dashboard/batch_prediction.png)
+
+### Model Performance
+![Model Performance](dashboard/model_performance.png)
